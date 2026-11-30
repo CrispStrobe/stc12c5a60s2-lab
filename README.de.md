@@ -17,6 +17,22 @@ schon nach LEGO-NXT-/EV3-Bytecode transpiliert. Siehe
 
 ---
 
+## Verwandte Repositories
+
+Zusammen bilden diese Repositories den STC-/8051-Teil von BrickWright:
+
+| Repository | Lizenz | Rolle |
+| --- | --- | --- |
+| [stc-compiler](https://github.com/CrispStrobe/stc-compiler) | MIT (wrapper) | Kompilierdienst und Browserseite: C, Keil C51 und Block-Pseudocode zu Intel-HEX über SDCC (und weitere Toolchains); Flasher im Browser. |
+| **stc12c5a60s2-lab** (dieses Repository) | MIT | Arbeit an echten Chips: Pinbelegung, Verdrahtung, Flashen ohne Windows-Werkzeuge und das Protokoll dessen, was auf Hardware verifiziert ist. |
+| [sdcc-wasm](https://github.com/CrispStrobe/sdcc-wasm) | GPL-2.0-or-later | SDCC 4.5.0 (mcs51) als WebAssembly, getrennt verteilt, damit Nicht-GPL-Anwendungen es bei Bedarf laden können. |
+| [emu8051-stc](https://github.com/CrispStrobe/emu8051-stc) | MIT | Einbettbarer 8051-Emulator mit STC12/STC15/STC89-Modellen, Debug-Schnittstelle und WASM-Build; enthält auch den Workflow, der sdcc-wasm baut. |
+| [ucsim-stc](https://github.com/CrispStrobe/ucsim-stc) | GPL-2.0-or-later | Fork des ucsim-Simulators aus SDCC mit STC-Prozessormodellen; der Referenzsimulator, gegen den emu8051-stc geprüft wird. |
+| [ack](https://github.com/CrispStrobe/ack) | BSD-style (ACK) | Fork des Amsterdam Compiler Kit: Pascal, Modula-2, BASIC und ANSI-C für die Z80-Bench und, in Arbeit, den 8051 (doc/I51-PLAN.md). |
+
+---
+
+
 ## Inhalt
 
 1. [Pinbelegung](#1-pinbelegung)
